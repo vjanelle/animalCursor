@@ -1,6 +1,17 @@
 name: Build Animal Cursor DMG
 
-on: status
+on:
+  status:
+  workflow_dispatch:
+    inputs:
+      commit:
+        description: Full commit SHA for a nonpublishing check
+        type: string
+        required: true
+      build_url:
+        description: Xcode Cloud build URL
+        type: string
+        required: true
 
 permissions:
   contents: write
@@ -8,15 +19,16 @@ permissions:
 jobs:
   dmg:
     if: >-
-      github.event.state == 'success' &&
+      (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main') ||
+      (github.event.state == 'success' &&
       github.event.sender.login == 'xcode-cloud[bot]' &&
-      github.event.context == 'AnimalCursor | Release'
+      github.event.context == 'AnimalCursor | Release')
     runs-on: macos-latest
     environment: release
-    concurrency: dmg-${{ github.event.sha }}
+    concurrency: dmg-${{ github.event.sha || inputs.commit }}
     timeout-minutes: 15
     env:
-      BUILD_SHA: ${{ github.event.sha }}
+      BUILD_SHA: ${{ github.event.sha || inputs.commit }}
     steps:
       # Run the packaging code from main, even for a tag on an older commit.
       - uses: actions/checkout@v6
@@ -26,12 +38,14 @@ jobs:
           persist-credentials: false
 
       - name: Check that the tagged commit belongs to main
-        run: git merge-base --is-ancestor "$BUILD_SHA" HEAD
+        run: |
+          [[ "$BUILD_SHA" =~ ^[0-9a-f]{40}$ ]] || exit 1
+          git merge-base --is-ancestor "$BUILD_SHA" HEAD
 
       - name: Download the notarized app from Xcode Cloud
         id: apple
         env:
-          BUILD_URL: ${{ github.event.target_url }}
+          BUILD_URL: ${{ github.event.target_url || inputs.build_url }}
           ASC_ISSUER_ID: ${{ vars.ASC_ISSUER_ID }}
           ASC_KEY_ID: ${{ vars.ASC_KEY_ID }}
           ASC_PRIVATE_KEY: ${{ secrets.ASC_PRIVATE_KEY }}
@@ -48,18 +62,20 @@ jobs:
           app=$(find .build/export -type d -name AnimalCursor.app -prune -print)
           test -d "$app"
           scripts/dmg.sh "$app" "$VERSION"
+          mkdir -p dist
+          cp .build/AnimalCursor.dmg .build/AnimalCursor.dmg.sha256 dist/
 
       - name: Save the candidate for testing
-        if: steps.apple.outputs.candidate == 'true'
+        if: steps.apple.outputs.tag && (steps.apple.outputs.candidate == 'true' || github.event_name == 'workflow_dispatch')
         uses: actions/upload-artifact@v4
         with:
           name: AnimalCursor-${{ steps.apple.outputs.tag }}
-          path: .build/AnimalCursor.dmg*
+          path: dist/AnimalCursor.dmg*
           if-no-files-found: error
           retention-days: 7
 
       - name: Publish a stable version
-        if: steps.apple.outputs.candidate == 'false'
+        if: github.event_name == 'status' && steps.apple.outputs.candidate == 'false'
         env:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ steps.apple.outputs.tag }}

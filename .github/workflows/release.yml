@@ -1,0 +1,75 @@
+name: Build Animal Cursor DMG
+
+on: status
+
+permissions:
+  contents: write
+
+jobs:
+  dmg:
+    if: >-
+      github.event.state == 'success' &&
+      github.event.sender.login == 'xcode-cloud[bot]' &&
+      github.event.context == 'AnimalCursor | Release'
+    runs-on: macos-latest
+    environment: release
+    concurrency: dmg-${{ github.event.sha }}
+    timeout-minutes: 15
+    env:
+      BUILD_SHA: ${{ github.event.sha }}
+    steps:
+      # Run the packaging code from main, even for a tag on an older commit.
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Check that the tagged commit belongs to main
+        run: git merge-base --is-ancestor "$BUILD_SHA" HEAD
+
+      - name: Download the notarized app from Xcode Cloud
+        id: apple
+        env:
+          BUILD_URL: ${{ github.event.target_url }}
+          ASC_ISSUER_ID: ${{ vars.ASC_ISSUER_ID }}
+          ASC_KEY_ID: ${{ vars.ASC_KEY_ID }}
+          ASC_PRIVATE_KEY: ${{ secrets.ASC_PRIVATE_KEY }}
+        run: |
+          mkdir -p .build
+          node scripts/download.mjs
+
+      - name: Verify the app and create the disk image
+        if: steps.apple.outputs.tag
+        env:
+          VERSION: ${{ steps.apple.outputs.version }}
+        run: |
+          ditto -x -k .build/export.zip .build/export
+          app=$(find .build/export -type d -name AnimalCursor.app -prune -print)
+          test -d "$app"
+          scripts/dmg.sh "$app" "$VERSION"
+
+      - name: Save the candidate for testing
+        if: steps.apple.outputs.candidate == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: AnimalCursor-${{ steps.apple.outputs.tag }}
+          path: .build/AnimalCursor.dmg*
+          if-no-files-found: error
+          retention-days: 7
+
+      - name: Publish a stable version
+        if: steps.apple.outputs.candidate == 'false'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.apple.outputs.tag }}
+        run: |
+          set -euo pipefail
+          test "$(gh api "repos/$GITHUB_REPOSITORY/commits/refs/tags/$TAG" --jq .sha)" = "$BUILD_SHA"
+          test "$(gh api "repos/$GITHUB_REPOSITORY/compare/$BUILD_SHA...main" --jq .merge_base_commit.sha)" = "$BUILD_SHA"
+          if existing=$(gh release view "$TAG" --json isDraft,assets); then
+            jq -e '.isDraft == false and ([.assets[] | select(.size > 0) | .name] | contains(["AnimalCursor.dmg","AnimalCursor.dmg.sha256"]))' <<< "$existing"
+            echo "The release already has both files."
+            exit 0
+          fi
+          gh release create "$TAG" --verify-tag --generate-notes .build/AnimalCursor.dmg .build/AnimalCursor.dmg.sha256

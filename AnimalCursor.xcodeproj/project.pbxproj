@@ -563,6 +563,7 @@
 					"-ObjC",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = local.animalcursor.AnimalCursor;
+				PRODUCT_NAME = AnimalCursor;
 				SDKROOT = macosx;
 			};
 			name = Debug;
@@ -583,7 +584,10 @@
 		B3988B594FD15C19047AF9E2 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ARCHS = "arm64 x86_64";
+				ARCHS = (
+					arm64,
+					x86_64,
+				);
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				COMBINE_HIDPI_IMAGES = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
@@ -598,6 +602,7 @@
 					"-ObjC",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = local.animalcursor.AnimalCursor;
+				PRODUCT_NAME = AnimalCursor;
 				SDKROOT = macosx;
 			};
 			name = Release;

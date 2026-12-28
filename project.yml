@@ -26,11 +26,12 @@ targets:
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: local.animalcursor.AnimalCursor
+        PRODUCT_NAME: AnimalCursor
         INFOPLIST_FILE: Resources/Info.plist
         ENABLE_HARDENED_RUNTIME: YES
       configs:
         Release:
-          ARCHS: arm64 x86_64
+          ARCHS: [arm64, x86_64]
           ONLY_ACTIVE_ARCH: NO
   AnimalKitTests:
     type: bundle.unit-test

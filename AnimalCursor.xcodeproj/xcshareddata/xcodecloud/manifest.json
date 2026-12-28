@@ -1,0 +1,9 @@
+{
+  "id" : "d2b9810c-3bc9-49c8-aebb-aae2332c44dc",
+  "targets" : [
+    {
+      "id" : "e2b15bac-9c14-4b00-afe3-92ca544dbdc4",
+      "name" : "AnimalCursor"
+    }
+  ]
+}

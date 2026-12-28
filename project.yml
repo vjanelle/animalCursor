@@ -1,0 +1,52 @@
+name: AnimalCursor
+options:
+  deploymentTarget:
+    macOS: "14.0"
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    OTHER_SWIFT_FLAGS: "$(inherited) -package-name AnimalCursor"
+    CODE_SIGN_STYLE: Automatic
+    DEVELOPMENT_TEAM: 6VTHZTZF59
+targets:
+  AnimalKit:
+    type: library.static
+    platform: macOS
+    sources: [Sources/AnimalKit]
+    settings:
+      SKIP_INSTALL: YES
+  AnimalCursor:
+    type: application
+    platform: macOS
+    sources:
+      - Sources/AnimalCursor
+      - Resources/AnimalCursor.icns
+    dependencies:
+      - target: AnimalKit
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: local.animalcursor.AnimalCursor
+        INFOPLIST_FILE: Resources/Info.plist
+        ENABLE_HARDENED_RUNTIME: YES
+      configs:
+        Release:
+          ARCHS: arm64 x86_64
+          ONLY_ACTIVE_ARCH: NO
+  AnimalKitTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources: [Tests/AnimalKitTests]
+    dependencies:
+      - target: AnimalKit
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: local.animalcursor.AnimalKitTests
+      GENERATE_INFOPLIST_FILE: YES
+schemes:
+  AnimalCursor:
+    build:
+      targets:
+        AnimalCursor: all
+    test:
+      targets: [AnimalKitTests]
+    archive:
+      config: Release

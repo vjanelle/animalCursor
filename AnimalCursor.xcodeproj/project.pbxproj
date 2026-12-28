@@ -1,0 +1,647 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0FF4491F45D94C0558EF1DF8 /* AnimalCursor.icns in Resources */ = {isa = PBXBuildFile; fileRef = 950726EE15DACB9280371D5F /* AnimalCursor.icns */; };
+		109A63BD3EA7DDD948112427 /* Motion.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2C28F0AC9DC692E8F3E7165 /* Motion.swift */; };
+		31495E8E8514B73680AFF3CA /* ClickMotionTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9411FF54F62EACE1C5A81A0 /* ClickMotionTests.swift */; };
+		32A051B1D1A7B4DF0E0BAA7A /* Skin.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFC05769DAA92DBCB6303225 /* Skin.swift */; };
+		3CFD7134CAD16A8E5491DA8B /* Skeleton.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0358B340FCB626FFF0EDC89 /* Skeleton.swift */; };
+		4244FD9FAD3C037A24504976 /* DepthBufferTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBB2784DE138714B1835EC41 /* DepthBufferTests.swift */; };
+		475CC77D6884A7405551C456 /* AnimalKitTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6E395F2F403E0C5FFD8DCAC /* AnimalKitTests.swift */; };
+		4818A4A652F4BD023F4E4242 /* MetalRendererTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83A807451D8A5C799A20D1ED /* MetalRendererTests.swift */; };
+		576C3103367B04F1B4F12C60 /* RestTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F491E1B731968FDF33DDC84 /* RestTests.swift */; };
+		71216DEB51CDC447A3FA983D /* Face.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3EAB068FF42CF598151D8A01 /* Face.swift */; };
+		860A824DFCD18727CC6ABDCA /* DepthBuffer.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8FC041DE9ADA9671428099C /* DepthBuffer.swift */; };
+		99746B71C9D230CEEF379E95 /* libAnimalKit.a in Frameworks */ = {isa = PBXBuildFile; fileRef = D5A20A96375ECCDDAFF5DD67 /* libAnimalKit.a */; };
+		A99AA7F9C6425DC6A9477201 /* MetalRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FA545FCC66D7A98E471DFED /* MetalRenderer.swift */; };
+		AE2E3815B67E0AB4BAEEC9C8 /* MeshTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E45D86F08E6ADB1961746F4A /* MeshTests.swift */; };
+		BA8B5AEBE5B2B836843B80E0 /* PlayFightTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2CFF028F28017BCA325ED7B0 /* PlayFightTests.swift */; };
+		BCD590CEA95318B02FD30DD9 /* Artwork.swift in Sources */ = {isa = PBXBuildFile; fileRef = F88103EDA4B22608849B885C /* Artwork.swift */; };
+		C07B9503055647D3548D60E4 /* PawVisibilityTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B014FDA085E481DE5971A66 /* PawVisibilityTests.swift */; };
+		C8CB21F1D7DC1E12F4BCB865 /* Companion.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1DBA1274EEF87E49241997A /* Companion.swift */; };
+		CD47E266E3D809A7CE372AC3 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB18DC16CEEF34A04C6C730F /* main.swift */; };
+		CE8F5F0B5256E57EE462C4BF /* libAnimalKit.a in Frameworks */ = {isa = PBXBuildFile; fileRef = D5A20A96375ECCDDAFF5DD67 /* libAnimalKit.a */; };
+		E972DF00D8FACC53CA2436DE /* MeshRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D56296FEAC23519711294CA /* MeshRenderer.swift */; };
+		F5F3DE4879CB3C09AA79AE29 /* CatShaders.swift in Sources */ = {isa = PBXBuildFile; fileRef = 015A160880D801749DD153F4 /* CatShaders.swift */; };
+		FC3311D1669F74392CA74423 /* Mesh.swift in Sources */ = {isa = PBXBuildFile; fileRef = D57280E3D0ED0F8BA13EB6D1 /* Mesh.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		83B6ABCD609B5B535088802A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 52F34B197AF4C22DF1DC31F2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 638FDED09947E4B8E9021999;
+			remoteInfo = AnimalKit;
+		};
+		B562340FF37209C50C5DAA7E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 52F34B197AF4C22DF1DC31F2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 638FDED09947E4B8E9021999;
+			remoteInfo = AnimalKit;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		015A160880D801749DD153F4 /* CatShaders.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CatShaders.swift; sourceTree = "<group>"; };
+		2CFF028F28017BCA325ED7B0 /* PlayFightTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayFightTests.swift; sourceTree = "<group>"; };
+		2D56296FEAC23519711294CA /* MeshRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeshRenderer.swift; sourceTree = "<group>"; };
+		2FA545FCC66D7A98E471DFED /* MetalRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetalRenderer.swift; sourceTree = "<group>"; };
+		3EAB068FF42CF598151D8A01 /* Face.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Face.swift; sourceTree = "<group>"; };
+		6B014FDA085E481DE5971A66 /* PawVisibilityTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PawVisibilityTests.swift; sourceTree = "<group>"; };
+		7F491E1B731968FDF33DDC84 /* RestTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestTests.swift; sourceTree = "<group>"; };
+		83A807451D8A5C799A20D1ED /* MetalRendererTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetalRendererTests.swift; sourceTree = "<group>"; };
+		950726EE15DACB9280371D5F /* AnimalCursor.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = AnimalCursor.icns; sourceTree = "<group>"; };
+		BB18DC16CEEF34A04C6C730F /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		BFC05769DAA92DBCB6303225 /* Skin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Skin.swift; sourceTree = "<group>"; };
+		C0358B340FCB626FFF0EDC89 /* Skeleton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Skeleton.swift; sourceTree = "<group>"; };
+		C6E395F2F403E0C5FFD8DCAC /* AnimalKitTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimalKitTests.swift; sourceTree = "<group>"; };
+		D57280E3D0ED0F8BA13EB6D1 /* Mesh.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Mesh.swift; sourceTree = "<group>"; };
+		D5A20A96375ECCDDAFF5DD67 /* libAnimalKit.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = libAnimalKit.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		D8727F200FCEA4D0473AEEB5 /* AnimalKitTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AnimalKitTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DBB2784DE138714B1835EC41 /* DepthBufferTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DepthBufferTests.swift; sourceTree = "<group>"; };
+		DD108AAC3333B716C05F8658 /* AnimalCursor.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AnimalCursor.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E2C28F0AC9DC692E8F3E7165 /* Motion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Motion.swift; sourceTree = "<group>"; };
+		E45D86F08E6ADB1961746F4A /* MeshTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeshTests.swift; sourceTree = "<group>"; };
+		E8FC041DE9ADA9671428099C /* DepthBuffer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DepthBuffer.swift; sourceTree = "<group>"; };
+		F1DBA1274EEF87E49241997A /* Companion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Companion.swift; sourceTree = "<group>"; };
+		F88103EDA4B22608849B885C /* Artwork.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Artwork.swift; sourceTree = "<group>"; };
+		F9411FF54F62EACE1C5A81A0 /* ClickMotionTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClickMotionTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		58478F0258CF719B1D2DD627 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CE8F5F0B5256E57EE462C4BF /* libAnimalKit.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		82357D9816F920222B616860 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				99746B71C9D230CEEF379E95 /* libAnimalKit.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1F299C2E8624B636293438AD = {
+			isa = PBXGroup;
+			children = (
+				50E87A1EF2B822F46DAB6AD6 /* AnimalCursor */,
+				55AF748E95D9C78057DBC9C0 /* AnimalKit */,
+				4E0C91EECE2997743236DC6E /* AnimalKitTests */,
+				C3300734A3FA97FC9BE03271 /* Resources */,
+				3F6C971B7DD71FDEAF0FF9AD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		38F97808431B54D6EF0C3DAB /* Metal */ = {
+			isa = PBXGroup;
+			children = (
+				015A160880D801749DD153F4 /* CatShaders.swift */,
+				2FA545FCC66D7A98E471DFED /* MetalRenderer.swift */,
+			);
+			path = Metal;
+			sourceTree = "<group>";
+		};
+		3F6C971B7DD71FDEAF0FF9AD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DD108AAC3333B716C05F8658 /* AnimalCursor.app */,
+				D8727F200FCEA4D0473AEEB5 /* AnimalKitTests.xctest */,
+				D5A20A96375ECCDDAFF5DD67 /* libAnimalKit.a */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4E0C91EECE2997743236DC6E /* AnimalKitTests */ = {
+			isa = PBXGroup;
+			children = (
+				C6E395F2F403E0C5FFD8DCAC /* AnimalKitTests.swift */,
+				F9411FF54F62EACE1C5A81A0 /* ClickMotionTests.swift */,
+				DBB2784DE138714B1835EC41 /* DepthBufferTests.swift */,
+				E45D86F08E6ADB1961746F4A /* MeshTests.swift */,
+				83A807451D8A5C799A20D1ED /* MetalRendererTests.swift */,
+				6B014FDA085E481DE5971A66 /* PawVisibilityTests.swift */,
+				2CFF028F28017BCA325ED7B0 /* PlayFightTests.swift */,
+				7F491E1B731968FDF33DDC84 /* RestTests.swift */,
+			);
+			name = AnimalKitTests;
+			path = Tests/AnimalKitTests;
+			sourceTree = "<group>";
+		};
+		50E87A1EF2B822F46DAB6AD6 /* AnimalCursor */ = {
+			isa = PBXGroup;
+			children = (
+				F1DBA1274EEF87E49241997A /* Companion.swift */,
+				BB18DC16CEEF34A04C6C730F /* main.swift */,
+			);
+			name = AnimalCursor;
+			path = Sources/AnimalCursor;
+			sourceTree = "<group>";
+		};
+		55AF748E95D9C78057DBC9C0 /* AnimalKit */ = {
+			isa = PBXGroup;
+			children = (
+				F88103EDA4B22608849B885C /* Artwork.swift */,
+				E8FC041DE9ADA9671428099C /* DepthBuffer.swift */,
+				3EAB068FF42CF598151D8A01 /* Face.swift */,
+				D57280E3D0ED0F8BA13EB6D1 /* Mesh.swift */,
+				2D56296FEAC23519711294CA /* MeshRenderer.swift */,
+				E2C28F0AC9DC692E8F3E7165 /* Motion.swift */,
+				C0358B340FCB626FFF0EDC89 /* Skeleton.swift */,
+				BFC05769DAA92DBCB6303225 /* Skin.swift */,
+				38F97808431B54D6EF0C3DAB /* Metal */,
+			);
+			name = AnimalKit;
+			path = Sources/AnimalKit;
+			sourceTree = "<group>";
+		};
+		C3300734A3FA97FC9BE03271 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				950726EE15DACB9280371D5F /* AnimalCursor.icns */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3C008C3926DB48C7FF85EDA8 /* AnimalKitTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D73B54F75969C2DD75D9D201 /* Build configuration list for PBXNativeTarget "AnimalKitTests" */;
+			buildPhases = (
+				743BAFF6A46B0A2B3242D14B /* Sources */,
+				58478F0258CF719B1D2DD627 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3A3692B0EA72822749BA2674 /* PBXTargetDependency */,
+			);
+			name = AnimalKitTests;
+			packageProductDependencies = (
+			);
+			productName = AnimalKitTests;
+			productReference = D8727F200FCEA4D0473AEEB5 /* AnimalKitTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		638FDED09947E4B8E9021999 /* AnimalKit */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F342AA3E12925B7842C4B795 /* Build configuration list for PBXNativeTarget "AnimalKit" */;
+			buildPhases = (
+				73AEDBB50824F636AB661590 /* Sources */,
+				1924CBDB080BCBED097EF3B5 /* Copy Swift Objective-C Interface Header */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AnimalKit;
+			packageProductDependencies = (
+			);
+			productName = AnimalKit;
+			productReference = D5A20A96375ECCDDAFF5DD67 /* libAnimalKit.a */;
+			productType = "com.apple.product-type.library.static";
+		};
+		E41EF7E262BB4E4C3A2F2190 /* AnimalCursor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 346A6BAAF66FC7836522B9B1 /* Build configuration list for PBXNativeTarget "AnimalCursor" */;
+			buildPhases = (
+				DA09A2601AFD8F41753C7E56 /* Sources */,
+				A53AA6AF93A901E0A4E677C6 /* Resources */,
+				82357D9816F920222B616860 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				0490952BCD6D13D87564616B /* PBXTargetDependency */,
+			);
+			name = AnimalCursor;
+			packageProductDependencies = (
+			);
+			productName = AnimalCursor;
+			productReference = DD108AAC3333B716C05F8658 /* AnimalCursor.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		52F34B197AF4C22DF1DC31F2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					3C008C3926DB48C7FF85EDA8 = {
+						DevelopmentTeam = 6VTHZTZF59;
+						ProvisioningStyle = Automatic;
+					};
+					638FDED09947E4B8E9021999 = {
+						DevelopmentTeam = 6VTHZTZF59;
+						ProvisioningStyle = Automatic;
+					};
+					E41EF7E262BB4E4C3A2F2190 = {
+						DevelopmentTeam = 6VTHZTZF59;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 92E70321148946D12A221ED4 /* Build configuration list for PBXProject "AnimalCursor" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 1F299C2E8624B636293438AD;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 3F6C971B7DD71FDEAF0FF9AD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				638FDED09947E4B8E9021999 /* AnimalKit */,
+				E41EF7E262BB4E4C3A2F2190 /* AnimalCursor */,
+				3C008C3926DB48C7FF85EDA8 /* AnimalKitTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A53AA6AF93A901E0A4E677C6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0FF4491F45D94C0558EF1DF8 /* AnimalCursor.icns in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		1924CBDB080BCBED097EF3B5 /* Copy Swift Objective-C Interface Header */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"$(DERIVED_SOURCES_DIR)/$(SWIFT_OBJC_INTERFACE_HEADER_NAME)",
+			);
+			name = "Copy Swift Objective-C Interface Header";
+			outputPaths = (
+				"$(BUILT_PRODUCTS_DIR)/include/$(PRODUCT_MODULE_NAME)/$(SWIFT_OBJC_INTERFACE_HEADER_NAME)",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "ditto \"${SCRIPT_INPUT_FILE_0}\" \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		73AEDBB50824F636AB661590 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BCD590CEA95318B02FD30DD9 /* Artwork.swift in Sources */,
+				F5F3DE4879CB3C09AA79AE29 /* CatShaders.swift in Sources */,
+				860A824DFCD18727CC6ABDCA /* DepthBuffer.swift in Sources */,
+				71216DEB51CDC447A3FA983D /* Face.swift in Sources */,
+				FC3311D1669F74392CA74423 /* Mesh.swift in Sources */,
+				E972DF00D8FACC53CA2436DE /* MeshRenderer.swift in Sources */,
+				A99AA7F9C6425DC6A9477201 /* MetalRenderer.swift in Sources */,
+				109A63BD3EA7DDD948112427 /* Motion.swift in Sources */,
+				3CFD7134CAD16A8E5491DA8B /* Skeleton.swift in Sources */,
+				32A051B1D1A7B4DF0E0BAA7A /* Skin.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		743BAFF6A46B0A2B3242D14B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				475CC77D6884A7405551C456 /* AnimalKitTests.swift in Sources */,
+				31495E8E8514B73680AFF3CA /* ClickMotionTests.swift in Sources */,
+				4244FD9FAD3C037A24504976 /* DepthBufferTests.swift in Sources */,
+				AE2E3815B67E0AB4BAEEC9C8 /* MeshTests.swift in Sources */,
+				4818A4A652F4BD023F4E4242 /* MetalRendererTests.swift in Sources */,
+				C07B9503055647D3548D60E4 /* PawVisibilityTests.swift in Sources */,
+				BA8B5AEBE5B2B836843B80E0 /* PlayFightTests.swift in Sources */,
+				576C3103367B04F1B4F12C60 /* RestTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DA09A2601AFD8F41753C7E56 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C8CB21F1D7DC1E12F4BCB865 /* Companion.swift in Sources */,
+				CD47E266E3D809A7CE372AC3 /* main.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		0490952BCD6D13D87564616B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 638FDED09947E4B8E9021999 /* AnimalKit */;
+			targetProxy = B562340FF37209C50C5DAA7E /* PBXContainerItemProxy */;
+		};
+		3A3692B0EA72822749BA2674 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 638FDED09947E4B8E9021999 /* AnimalKit */;
+			targetProxy = 83B6ABCD609B5B535088802A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		15DA400DCFF511026926027A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 6VTHZTZF59;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_SWIFT_FLAGS = "$(inherited) -package-name AnimalCursor";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		1983C8AE4508EF35855355E4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 6VTHZTZF59;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				OTHER_SWIFT_FLAGS = "$(inherited) -package-name AnimalCursor";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		37BAA9826ED64525C70AC0F4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.animalcursor.AnimalKitTests;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		468B1410E4C2FBB914B47836 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.animalcursor.AnimalKitTests;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		4F56B0A42FF5E52A698354EA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		5FCFB85AF2176FE634CB051D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.animalcursor.AnimalCursor;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		669598ADF8313265BA3933AB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		B3988B594FD15C19047AF9E2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "arm64 x86_64";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.animalcursor.AnimalCursor;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		346A6BAAF66FC7836522B9B1 /* Build configuration list for PBXNativeTarget "AnimalCursor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5FCFB85AF2176FE634CB051D /* Debug */,
+				B3988B594FD15C19047AF9E2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		92E70321148946D12A221ED4 /* Build configuration list for PBXProject "AnimalCursor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				15DA400DCFF511026926027A /* Debug */,
+				1983C8AE4508EF35855355E4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D73B54F75969C2DD75D9D201 /* Build configuration list for PBXNativeTarget "AnimalKitTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				468B1410E4C2FBB914B47836 /* Debug */,
+				37BAA9826ED64525C70AC0F4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F342AA3E12925B7842C4B795 /* Build configuration list for PBXNativeTarget "AnimalKit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				669598ADF8313265BA3933AB /* Debug */,
+				4F56B0A42FF5E52A698354EA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 52F34B197AF4C22DF1DC31F2 /* Project object */;
+}

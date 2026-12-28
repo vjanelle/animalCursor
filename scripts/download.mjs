@@ -8,12 +8,9 @@ const workflow = '585E8FF5-19B6-44FF-8133-930D5AFAA081';
 const { BUILD_URL, BUILD_SHA, ASC_ISSUER_ID, GITHUB_OUTPUT } = process.env;
 const url = new URL(BUILD_URL);
 const id = url.pathname.split('/').pop();
-const paths = [
-  '/teams/' + ASC_ISSUER_ID + '/xcode-cloud/products/' + product + '/builds/' + id,
-  '/apps/6852953276/ci/builds/' + id
-];
-if (url.origin !== 'https://appstoreconnect.apple.com' || !paths.includes(url.pathname) ||
-    !/^[0-9a-f-]{36}$/i.test(id)) throw new Error('Unexpected Apple build URL');
+const path = '/teams/' + ASC_ISSUER_ID + '/apps/6852953276/ci/builds/' + id;
+if (url.href !== 'https://appstoreconnect.apple.com' + path ||
+    !/^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i.test(id)) throw new Error('Unexpected Apple build URL');
 
 const run = await apple('ciBuildRuns/' + id + '?include=sourceBranchOrTag,workflow,product');
 const related = type => run.included.find(item => item.type === type);
@@ -38,8 +35,11 @@ console.log('Verified Xcode Cloud build', result.number, tag, commit);
 async function findArchive() {
   const actions = await apple('ciBuildRuns/' + id + '/actions');
   for (const action of actions.data) {
+    if (action.attributes.completionStatus !== 'SUCCEEDED') continue;
     const artifacts = await apple('ciBuildActions/' + action.id + '/artifacts');
-    const archive = artifacts.data.find(item => item.attributes.fileType === 'STAPLED_NOTARIZED_ARCHIVE');
+    const archive = artifacts.data.find(item =>
+      item.attributes.fileType === 'STAPLED_NOTARIZED_ARCHIVE' &&
+      item.attributes.fileName === 'AnimalCursor.app.zip');
     if (archive) return archive.attributes.downloadUrl;
   }
 }
